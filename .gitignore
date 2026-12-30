@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+# Exports contain player names. Never commit them.
+skills-backup-*.json
+skills-*.csv
+player-progress-backup-*.json
+player-progress-*.csv
+*-progress.png
